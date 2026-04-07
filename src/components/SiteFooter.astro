@@ -1,0 +1,22 @@
+---
+import { CONTACT_EMAIL, SITE_NAME } from '../config/site';
+import BookingLink from './BookingLink.astro';
+---
+
+<footer class="border-t border-slate-200 bg-white px-4 py-12 sm:px-6">
+	<div class="mx-auto flex max-w-5xl flex-col items-center justify-between gap-8 sm:flex-row sm:items-start">
+		<div class="text-center sm:text-left">
+			<p class="font-semibold text-slate-900">{SITE_NAME}</p>
+			<a
+				href={`mailto:${CONTACT_EMAIL}`}
+				class="mt-2 block text-sm text-indigo-700 hover:text-indigo-600"
+			>
+				{CONTACT_EMAIL}
+			</a>
+		</div>
+		<div class="flex flex-col items-center gap-3 sm:items-end">
+			<BookingLink class="px-6">Book a 15-minute call</BookingLink>
+			<p class="text-xs text-slate-500">© {new Date().getFullYear()} {SITE_NAME}</p>
+		</div>
+	</div>
+</footer>

@@ -1,0 +1,23 @@
+---
+import Layout from '../layouts/Layout.astro';
+import SiteHeader from '../components/SiteHeader.astro';
+import Hero from '../components/Hero.astro';
+import HowItWorks from '../components/HowItWorks.astro';
+import Services from '../components/Services.astro';
+import SocialProof from '../components/SocialProof.astro';
+import Faq from '../components/Faq.astro';
+import SiteFooter from '../components/SiteFooter.astro';
+import { SITE_NAME, DESCRIPTION } from '../config/site';
+---
+
+<Layout title={`${SITE_NAME} · Book a call`} description={DESCRIPTION}>
+	<SiteHeader />
+	<main>
+		<Hero />
+		<HowItWorks />
+		<Services />
+		<SocialProof />
+		<Faq />
+	</main>
+	<SiteFooter />
+</Layout>

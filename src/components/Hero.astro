@@ -1,0 +1,27 @@
+---
+import { TAGLINE } from '../config/site';
+import BookingLink from './BookingLink.astro';
+---
+
+<section class="border-b border-slate-100 bg-gradient-to-b from-slate-50 to-white px-4 py-16 sm:px-6 sm:py-24">
+	<div class="mx-auto max-w-3xl text-center">
+		<p class="text-sm font-medium uppercase tracking-wider text-indigo-600">Intro call — 15 minutes</p>
+		<h1 class="mt-3 text-4xl font-bold tracking-tight text-slate-900 sm:text-5xl">
+			{TAGLINE}
+		</h1>
+		<p class="mx-auto mt-5 max-w-xl text-lg leading-relaxed text-slate-600">
+			Tell me what you are working on. I will listen, ask a few questions, and we will see if it makes sense to
+			keep talking. No obligation.
+		</p>
+		<div class="mt-10 flex flex-col items-center justify-center gap-3 sm:flex-row sm:gap-4">
+			<BookingLink class="min-w-[200px] px-8 py-3 text-base">Book a 15-minute call</BookingLink>
+			<a
+				href="#how-it-works"
+				class="inline-flex min-w-[200px] items-center justify-center rounded-lg border border-slate-300 bg-white px-8 py-3 text-base font-semibold text-slate-800 shadow-sm transition hover:bg-slate-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-slate-400"
+			>
+				See how it works
+			</a>
+		</div>
+		<p class="mt-6 text-sm text-slate-500">Opens in a new tab · Pick a time that works for you</p>
+	</div>
+</section>

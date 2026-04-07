@@ -1,0 +1,29 @@
+---
+import { BOOKING_URL } from '../config/site';
+
+interface Props {
+	class?: string;
+	variant?: 'primary' | 'secondary' | 'ghost';
+}
+
+const { class: className = '', variant = 'primary' } = Astro.props;
+
+const base =
+	'inline-flex items-center justify-center rounded-lg px-5 py-2.5 text-sm font-semibold transition focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2';
+const variants: Record<NonNullable<Props['variant']>, string> = {
+	primary:
+		'bg-indigo-600 text-white shadow-sm hover:bg-indigo-500 focus-visible:outline-indigo-600',
+	secondary:
+		'border border-slate-300 bg-white text-slate-900 shadow-sm hover:bg-slate-50 focus-visible:outline-slate-400',
+	ghost: 'text-indigo-700 hover:text-indigo-600 focus-visible:outline-indigo-600',
+};
+---
+
+<a
+	href={BOOKING_URL}
+	target="_blank"
+	rel="noopener noreferrer"
+	class:list={[base, variants[variant], className]}
+>
+	<slot />
+</a>

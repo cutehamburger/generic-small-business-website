@@ -1,0 +1,31 @@
+---
+const placeholders = [
+	{
+		quote: '“Replace with a short client quote when you have one.”',
+		attribution: 'Name, Role · Company',
+	},
+	{
+		quote: '“Second testimonial—or delete this card until you have real social proof.”',
+		attribution: 'Name, Role · Company',
+	},
+];
+---
+
+<section class="px-4 py-16 sm:px-6 sm:py-20">
+	<div class="mx-auto max-w-5xl">
+		<h2 class="text-center text-3xl font-bold tracking-tight text-slate-900">What people say</h2>
+		<p class="mx-auto mt-3 max-w-2xl text-center text-slate-600">
+			Placeholder quotes—swap for real testimonials or logos when ready.
+		</p>
+		<ul class="mt-12 grid gap-6 lg:grid-cols-2">
+			{
+				placeholders.map((p) => (
+					<li class="rounded-2xl border border-dashed border-slate-300 bg-slate-50/50 p-8">
+						<p class="text-base italic leading-relaxed text-slate-700">{p.quote}</p>
+						<p class="mt-4 text-sm font-medium text-slate-500">{p.attribution}</p>
+					</li>
+				))
+			}
+		</ul>
+	</div>
+</section>

@@ -1,0 +1,18 @@
+---
+import { SITE_NAME } from '../config/site';
+import BookingLink from './BookingLink.astro';
+---
+
+<header
+	class="sticky top-0 z-20 border-b border-slate-200/80 bg-white/90 backdrop-blur supports-[backdrop-filter]:bg-white/75"
+>
+	<div class="mx-auto flex max-w-5xl items-center justify-between gap-4 px-4 py-3 sm:px-6">
+		<a href="/" class="text-base font-semibold tracking-tight text-slate-900">{SITE_NAME}</a>
+		<nav class="hidden items-center gap-6 text-sm font-medium text-slate-600 sm:flex">
+			<a href="#how-it-works" class="hover:text-slate-900">How it works</a>
+			<a href="#services" class="hover:text-slate-900">Services</a>
+			<a href="#faq" class="hover:text-slate-900">FAQ</a>
+		</nav>
+		<BookingLink class="shrink-0">Book 15 min</BookingLink>
+	</div>
+</header>
